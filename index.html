@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Buenas Viagens! Encontre passeios e destinos pelo mundo com praticidade.">
+    <title>Buenas Viagens! - Explore o Mundo</title>
+    <!-- Tipografia -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+            <link href="https://fonts.googleapis.com/css2?family=Itim&display=swap" rel="stylesheet">
+            <link href="https://fonts.googleapis.com/css2?family=Annie+Use+Your+Telescope&display=swap" rel="stylesheet">
+    <!-- Estilos principais -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Script (adiantado com defer para performance) -->
+    <script src="script.js" defer></script>
+    </head>
+<body>
+
+    <header id="header" role="banner">
+      <div class="container header-content">
+        <a href="index.html" class="logo" aria-label="Voltar para a página inicial">Buenas Viagens!</a>
+
+        <button id="btn-mobile" aria-label="Abrir Menu" aria-expanded="false" aria-controls="menu">
+          <span class="hamburguer"></span>
+        </button>
+
+        <nav id="nav" role="navigation" aria-label="Menu principal">
+          <ul id="menu">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#passeios">Passeios</a></li>
+            <li><a href="#destinos">Destinos</a></li>
+            <li><a href="#avaliacoes">Avaliações</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main role="main">
+        <!-- Hero: fundo definido no CSS para separar responsabilidades -->
+        <section id="home" class="hero">
+            <div class="hero-overlay"></div>
+            <div class="container hero-content">
+                <h1 class="titulo-principal">EXPLORE O MUNDO!</h1>
+            </div>
+            <form id="form-busca" class="search-bar" novalidate>
+                <div class="input-group">
+                    <label for="destino">Para onde vamos?</label>
+                    <input type="text" id="destino" name="destino" autocomplete="off" required>
+                </div>
+                <div class="input-group">
+                    <label for="ida">Ida</label>
+                    <input type="date" id="ida" name="ida" required>
+                </div>
+                <div class="input-group">
+                    <label for="volta">Volta</label>
+                    <input type="date" id="volta" name="volta" required>
+                </div>
+                <button type="submit" class="btn btn-primary">Buscar</button>
+            </form>
+        </section>
+
+
+
+        <section id="passeios" class="section-padrao passeios">
+            <div class="container">
+                <div class="container-texto">
+                    <h2 class="titulo-secao">Próximos Passeios e Destinos</h2>
+                    
+                    <p>Eligendi, unde neque libero, ab officia laboriosam alias consequuntur laborum eveniet ipsa ex!</p>
+                    <p>Rerum architecto dolorum totam quae, magni minima at vero quas voluptas laboriosam autem accusamus nulla eaque officia ipsum distinctio, et inventore facilis vitae consequatur quod omnis voluptates ipsa?</p>
+                    <p>Libero inventore dolores necessitatibus omnis voluptate. Sit, officia accusantium consequatur commodi eum deleniti et dolores deserunt accusamus cupiditate animi recusandae assumenda.</p>
+                    <p>Similique, eveniet.</p>
+                    
+                    <a href="#" class="btn btn-primary btn-saiba-mais">Saiba mais</a>
+                </div>
+                <div class="passeios-imagem">
+                    <img src="img/polaroids.png" alt="Polaroids de viagem">
+                </div>
+            </div>
+        </section>
+        
+        <section id="destinos" class="section-padrao destinos">
+            <div class="container">
+                <h2 class="titulo-secao">Para onde você quer viajar?</h2>
+                
+                <div class="grid-destinos">
+                    <article class="card-destino">
+                        <div class="card-img" style="background-image: url('img/barcelona.png');"></div>
+                        <div class="card-info">
+                            <div class="card-header">
+                                <div>
+                                    <h3>Barcelona, Espanha</h3>
+                                    <p class="descricao">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                                    <span class="preco">R$ 3.900,00</span>
+                                </div>
+                                <a href="#" class="btn-saiba-mais-card">Saiba mais</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="card-destino">
+                        <div class="card-img" style="background-image: url('img/porto.png');"></div>
+                        <div class="card-info">
+                            <div class="card-header">
+                                <div>
+                                    <h3>Porto, Portugal</h3>
+                                    <p class="descricao">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                                    <span class="preco">R$ 3.700,00</span>
+                                </div>
+                                <a href="#" class="btn-saiba-mais-card">Saiba mais</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="card-destino">
+                        <div class="card-img" style="background-image: url('img/milao.png');"></div>
+                        <div class="card-info">
+                            <div class="card-header">
+                                <div>
+                                    <h3>Milão, Itália</h3>
+                                    <p class="descricao">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                                    <span class="preco">R$ 3.500,00</span>
+                                </div>
+                                <a href="#" class="btn-saiba-mais-card">Saiba mais</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="card-destino">
+                        <div class="card-img" style="background-image: url('img/londres.png');"></div>
+                        <div class="card-info">
+                            <div class="card-header">
+                                <div>
+                                    <h3>Londres, Inglaterra</h3>
+                                    <p class="descricao">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                                    <span class="preco">R$ 4.200,00</span>
+                                </div>
+                                <a href="#" class="btn-saiba-mais-card">Saiba mais</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="card-destino">
+                        <div class="card-img" style="background-image: url('img/lauterbrunnen,.png');"></div>
+                        <div class="card-info">
+                            <div class="card-header">
+                                <div>
+                                    <h3>Lauterbrunnen, Suíça</h3>
+                                    <p class="descricao">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                                    <span class="preco">R$ 3.900,00</span>
+                                </div>
+                                <a href="#" class="btn-saiba-mais-card">Saiba mais</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="card-destino">
+                        <div class="card-img" style="background-image: url('img/paris.png');"></div>
+                        <div class="card-info">
+                            <div class="card-header">
+                                <div>
+                                    <h3>Paris, França</h3>
+                                    <p class="descricao">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                                    <span class="preco">R$ 4.500,00</span>
+                                </div>
+                                <a href="#" class="btn-saiba-mais-card">Saiba mais</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="avaliacoes" class="section-padrao avaliacoes-bg">
+            <div class="container">
+                <h2 class="titulo-secao">Avaliações de Clientes</h2>
+                
+                <div class="review-carousel">
+                    <button class="carousel-arrow left-arrow" aria-label="Avaliação anterior">&#10094;</button>
+                    
+                    <article class="card-depoimento">
+                        <p>"Experiência excelente do início ao fim. Organização impecável e destinos inesquecíveis."</p>
+                        <cite>- Ana Souza, Exploradora</cite>
+                        <div class="review-avatar">
+                            <img src="img/avatar.png" alt="Foto de perfil">
+                        </div>
+                    </article>
+
+                    <button class="carousel-arrow right-arrow" aria-label="Próxima avaliação">&#10095;</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contato">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <h3>Buenas Viagens!</h3>
+                <p>Buenas Viagens e Turismo S.A.</p>
+                <p>Av da Boa Vista, 1234 Porto, Portugal</p>
+            </div>
+            <div class="footer-col">
+                <h4>Nossos Parceiros</h4>
+                <ul class="footer-lista">
+                    <li>Consectetur adiposong</li>
+                    <li>Pariatur autem faruire</li>
+                    <li>Tempora magnam</li>
+                    <li>perspiciatis aitas</li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>ASSINE A NOSSA NEWSLETTER</h4>
+                <form id="form-newsletter" class="newsletter-form">
+                    <input type="email" placeholder="Informe seu e-mail" name="email" autocomplete="email" required>
+                    <button type="submit" class="btn btn-small">Enviar</button>
+                </form>
+            </div>
+            <div class="footer-col footer-social">
+                <h4>Siga nossas redes sociais</h4>
+                <div class="social-links">
+                    <a href="#facebook" aria-label="Facebook"><img src="img/facebook.png" alt="Facebook"></a>
+                    <a href="#instagram" aria-label="Instagram"><img src="img/instagram.png" alt="Instagram"></a>
+                    <a href="#twitter" aria-label="X (Twitter)"><img src="img/x.png" alt="X"></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-copy">
+            <p>Buenas Viagens e Turismo S.A. — Todos os direitos reservados — 2025</p>
+        </div>
+    </footer>
+
+</body>
+</html>
